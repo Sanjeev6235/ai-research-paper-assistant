@@ -326,5 +326,3 @@ This project is licensed under the [MIT License](LICENSE).
 ---
 
 ⭐ If you find this project useful, consider giving it a star on GitHub!
-#   a i - r e s e a r c h - p a p e r - a s s i s t a n t  
- 
